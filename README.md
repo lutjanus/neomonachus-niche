@@ -1,6 +1,6 @@
 # Caribbean monk seal niche (*Neomonachus tropicalis*), LGM to 1952
 
-Data and code for: Ramírez Chávez, E. J. *Extinct with its habitat intact: niche, refugia and colony persistence of the Caribbean monk seal (Neomonachus tropicalis) from the Last Glacial Maximum to 1952*. Submitted to *Marine Mammal Science*.
+Data and code for: Ramírez Chávez, E. J. *Extinct with its habitat intact: niche, refugia and colony persistence of the Caribbean monk seal (Neomonachus tropicalis) from the Last Glacial Maximum to 1952*. Manuscript submitted for publication.
 
 ## Contents
 
