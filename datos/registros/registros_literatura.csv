@@ -1,0 +1,109 @@
+fuente,id,lon,lat,tipo,anio,edad_ap,edad_min_ap,edad_max_ap,incertidumbre_km,notas
+Adam_Garcia_2003,L001,-61.5833,16.25,historico,1667,,,,20,"Guadeloupe (AF), mapa 1. ca. 1667: >=20 focas observadas, muchas muertas"
+Adam_Garcia_2003,L002,-68.65,12.0,historico,1635,,,,5,"Klein Curacao (AN), mapa 2. <1635 (noviembre): número desconocido muertas"
+Adam_Garcia_2003,L003,-68.65,12.0,historico,1643,,,,5,"Klein Curacao (AN), mapa 2. ca. 1643 (16 feb): número desconocido muertas"
+Adam_Garcia_2003,L004,-75.8833,22.6167,historico,1836,,,,5,"Seal Cay, Ragged Island Range (BS), mapa 5. <=1836: <=500 observadas; también topónimo"
+Adam_Garcia_2003,L005,-76.0,24.25,historico,1850,,,,20,"Exuma Sound (BS), mapa 6. mediados de 1800 (año aproximado): número desconocido observadas; localidad general"
+Adam_Garcia_2003,L006,-75.4231,24.3114,historico,1850,,,,20,"Cat Island (BS), mapa 7. mediados de 1800 (año aproximado): número desconocido observadas; localidad general; coordenadas corregidas (original: 24°27'N 75°07'W, probable error de transcripción)"
+Adam_Garcia_2003,L007,-75.1167,23.25,historico,1850,,,,20,"Long Island (BS), mapa 8. mediados de 1800 (año aproximado): número desconocido observadas; localidad general"
+Adam_Garcia_2003,L008,-75.8401,23.523,historico,1850,,,,20,"Exuma Island (BS), mapa 9. mediados de 1800 (año aproximado): número desconocido observadas; localidad general; coordenadas corregidas (original: 24°15'N 76°30'W)"
+Adam_Garcia_2003,L009,-80.0,23.75,historico,1868,,,,20,"Cay Sal Bank (BS), mapa 10. 1868-1869: número desconocido muertas"
+Adam_Garcia_2003,L010,-81.3667,13.35,historico,1948,,,,5,"Isla de Providencia (CO), mapa 17. 1948: número desconocido observadas"
+Adam_Garcia_2003,L011,-79.8333,15.8333,historico,1952,,,,5,"Banco de Serranilla (CO), mapa 18. <1952: pequeña colonia; último registro confiable"
+Adam_Garcia_2003,L012,-83.0333,10.0,historico,1949,,,,5,"Puerto Limon (CR), mapa 19. 1949 (abril): tres focas (Isla Uvita o Pájaros)"
+Adam_Garcia_2003,L013,-79.95,21.6667,historico,1520,,,,5,"Arrecifes Viboras (CU), mapa 20. ca. 1520: muertas por náufragos"
+Adam_Garcia_2003,L014,-82.4833,22.1333,historico,1877,,,,20,"Isla de la Juventud (CU), mapa 21. 1877-1878 (invierno): muertas"
+Adam_Garcia_2003,L015,-82.3667,23.1333,historico,1883,,,,5,"La Habana (CU), mapa 22. 1883: una o dos muertas"
+Adam_Garcia_2003,L016,-74.5,20.35,historico,1935,,,,5,"Baracoa (CU), mapa 23. década de 1930 (año aproximado): observadas"
+Adam_Garcia_2003,L017,-75.85,20.0,historico,1935,,,,5,"Santiago (CU), mapa 24. década de 1930 (año aproximado): observadas"
+Adam_Garcia_2003,L018,-71.6333,17.4667,historico,1494,,,,5,"Isla Alta Vela (DO), mapa 25. 1494 (agosto): al menos ocho muertas (Colón)"
+Adam_Garcia_2003,L019,-86.1333,16.4,historico,1885,,,,5,"Islas Barbareta (HN), mapa 27. 1885: siete observadas"
+Adam_Garcia_2003,L020,-86.1333,16.4,historico,1885,,,,5,"Isla Morat (HN), mapa 27. 1885: tres observadas"
+Adam_Garcia_2003,L021,-86.5,16.5,historico,1948,,,,5,"Rosiland Bank (HN), mapa 28. 1948: varias observadas"
+Adam_Garcia_2003,L022,-77.8333,17.0,historico,1843,,,,5,"Pedro Cays (JM), mapa 33. <1843: observadas, una capturada"
+Adam_Garcia_2003,L023,-77.8333,17.0,historico,1846,,,,5,"Pedro Cays (JM), mapa 33. 1846 (primavera): cinco observadas, dos muertas"
+Adam_Garcia_2003,L024,-77.8333,17.0,historico,1850,,,,5,"Pedro Cays (JM), mapa 33. ca. 1850: numerosas"
+Adam_Garcia_2003,L025,-77.8333,17.0,historico,1939,,,,5,"Pedro Cays (JM), mapa 33. 1939: una capturada"
+Adam_Garcia_2003,L026,-77.8333,17.0,historico,1950,,,,5,"Pedro Cays (JM), mapa 33. <1950 (23 mayo): se oyeron ladrar"
+Adam_Garcia_2003,L027,-78.1333,18.2167,historico,1945,,,,5,"Savanna-la-Mar (JM), mapa 34. ca. 1945: una muerta"
+Adam_Garcia_2003,L028,-76.85,17.9,historico,1949,,,,5,"Drunken Man's Cay (JM), mapa 35. 1949 (noviembre): dos observadas"
+Adam_Garcia_2003,L029,-92.2667,20.95,historico,1847,,,,5,"Arrecife Triangulos (CAM), mapa 39. ca. 1847: muertas por náufragos"
+Adam_Garcia_2003,L030,-92.2667,20.95,historico,1856,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1856: dos observadas, restos de muchas"
+Adam_Garcia_2003,L031,-92.2667,20.95,historico,1882,,,,5,"Arrecife Triangulos (CAM), mapa 39. ca. 1882: al menos dos muertas"
+Adam_Garcia_2003,L032,-92.2667,20.95,historico,1886,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1886 (verano y 1-4 dic): muchas observadas, 49 muertas"
+Adam_Garcia_2003,L033,-92.2667,20.95,historico,1897,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1897: ca. 30 observadas, dos capturadas"
+Adam_Garcia_2003,L034,-92.2667,20.95,historico,1899,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1899 (primavera): observadas"
+Adam_Garcia_2003,L035,-92.2667,20.95,historico,1900,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1900 (18-23 junio): ca. 75 observadas, >=35 muertas (Nelson y Goldman)"
+Adam_Garcia_2003,L036,-92.2667,20.95,historico,1909,,,,5,"Arrecife Triangulos (CAM), mapa 39. <1909: cuatro capturadas"
+Adam_Garcia_2003,L037,-92.2667,20.95,historico,1911,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1911 (enero): ca. 200 muertas"
+Adam_Garcia_2003,L038,-92.2667,20.95,historico,1915,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1915: seis capturadas"
+Adam_Garcia_2003,L039,-92.2667,20.95,historico,1948,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1948 (junio): cuatro observadas"
+Adam_Garcia_2003,L040,-92.2667,20.95,historico,1949,,,,5,"Arrecife Triangulos (CAM), mapa 39. 1949: observadas"
+Adam_Garcia_2003,L041,-91.9667,20.2,historico,1950,,,,5,"Cayos Arcas (CAM), mapa 40. <1950: presencia"
+Adam_Garcia_2003,L042,-90.5333,19.85,historico,1886,,,,5,"Campeche (CAM), mapa 41. 1886 (29 nov): una capturada"
+Adam_Garcia_2003,L043,-90.0,22.0,historico,1887,,,,50,"Banco de Campeche (CAM), mapa 42. 1887 (11 mayo): dos capturadas; localidad general (banco)"
+Adam_Garcia_2003,L044,-86.7167,21.2,historico,1878,,,,5,"Anina Islands (QRO), mapa 43. <1878: abundantes, dos muertas"
+Adam_Garcia_2003,L045,-97.2167,21.45,historico,1524,,,,5,"Isla de Lobos (VER), mapa 46. 1524: muertas por náufragos de Cortés (también Timm et al. 1997)"
+Adam_Garcia_2003,L046,-89.7,22.5,historico,1675,,,,5,"Arrecife Alacran (YUC), mapa 47. <=1675: muchas muertas"
+Adam_Garcia_2003,L047,-89.7,22.5,historico,1877,,,,5,"Arrecife Alacran (YUC), mapa 47. 1877-1878 (invierno): muertas"
+Adam_Garcia_2003,L048,-89.7,22.5,historico,1890,,,,5,"Arrecife Alacran (YUC), mapa 47. <1890: presencia"
+Adam_Garcia_2003,L049,-89.7,22.5,historico,1909,,,,5,"Arrecife Alacran (YUC), mapa 47. <1909: cuatro capturadas (Triángulos o Alacrán)"
+Adam_Garcia_2003,L050,-89.7,22.5,historico,1948,,,,5,"Arrecife Alacran (YUC), mapa 47. <1948: observadas"
+Adam_Garcia_2003,L051,-81.5833,24.6667,historico,1550,,,,20,"Florida Keys (FL), mapa 53. mediados de 1500 (año aproximado): muertas"
+Adam_Garcia_2003,L052,-81.5833,24.6667,historico,1763,,,,20,"Florida Keys (FL), mapa 53. <1763: abundantes"
+Adam_Garcia_2003,L053,-81.8,24.55,historico,1906,,,,5,"Key West (FL), mapa 54. 1906 (25 feb): una muerta"
+Adam_Garcia_2003,L054,-81.8,24.55,historico,1922,,,,5,"Key West (FL), mapa 54. 1922 (15 marzo): una muerta"
+Adam_Garcia_2003,L055,-82.85,24.6667,historico,1513,,,,5,"Dry Tortugas (FL), mapa 55. 1513 (21 junio): 14 muertas (Ponce de León)"
+Adam_Garcia_2003,L056,-82.85,24.6667,historico,1742,,,,5,"Dry Tortugas (FL), mapa 55. 1742: muertas casi a diario por náufragos"
+Adam_Garcia_2003,L057,-82.85,24.6667,historico,1763,,,,5,"Dry Tortugas (FL), mapa 55. <1763: muertas"
+Adam_Garcia_2003,L058,-82.85,24.6667,historico,1905,,,,5,"Dry Tortugas (FL), mapa 55. 1903-1908: varias observadas, dos capturadas"
+Adam_Garcia_2003,L059,-80.1333,26.1167,historico,1875,,,,5,"Cape Florida (FL), mapa 56. 1875-1876: dos observadas"
+McClenachan_Cooper_2008,L060,-77.2,19.9,historico,1877,,,,20,"Colonia Sur de Cuba (CU), tabla 1. colonia (tipo de dato 3: grupos en tierra); última observación 1877; 5 observaciones"
+Timm_et_al_1997,L061,-86.5333,16.3333,historico,,,,,20,"Isla Roatan (HN), Timm loc. 7. sin fecha ni coordenadas en el original; coordenadas aproximadas"
+Adam_Garcia_2003,L062,-68.9833,12.1333,arqueologico,,3805,3790,3820,5,"Sint Michiel, Curacao (AN), mapa 3. Arcaico: falange"
+Adam_Garcia_2003,L063,-68.8333,12.0667,arqueologico,,950,400,1500,5,"Santa Barbara, Curacao (AN), mapa 3. Cerámico: cuboides y metatarso"
+Adam_Garcia_2003,L064,-62.9667,17.5,arqueologico,,1250,1100,1400,5,"Golden Rock, Sint Eustatius (AN), mapa 4. mandíbula"
+Adam_Garcia_2003,L065,-62.5667,17.1667,arqueologico,,2550,2550,2550,5,"Hickman's Shell Heap, Nevis (KN), mapa 38. al menos dos focas"
+Adam_Garcia_2003,L066,-62.5667,17.1667,arqueologico,,1660,1660,1660,5,"Hickman's Site, Nevis (KN), mapa 38. al menos una foca"
+Adam_Garcia_2003,L067,-66.6167,18.0167,arqueologico,,605,510,700,5,"Caracoles, Ponce (PR), mapa 50. premolar perforado, sitio taíno"
+Adam_Garcia_2003,L068,-81.7333,24.5667,arqueologico,,525,250,800,5,"Stock Island (FL), mapa 54. Glades II-III, sitio tequesta"
+Adam_Garcia_2003,L069,-82.6667,27.7667,arqueologico,,3650,2800,4500,5,"Long Bayou, St. Petersburg (FL), mapa 57. conchero: maxilar"
+Adam_Garcia_2003,L070,-82.1167,26.4333,arqueologico,,2100,1900,2300,5,"Wightman, Sanibel (FL), mapa 59."
+Adam_Garcia_2003,L071,-81.7333,25.9667,arqueologico,,1750,1500,2000,5,"Marco Island (FL), mapa 60. Glades I: >=3 focas"
+Adam_Garcia_2003,L072,-80.1833,25.7667,arqueologico,,1250,500,2000,5,"Granada, Miami (FL), mapa 61. Glades I-III: >=3 dientes"
+Adam_Garcia_2003,L073,-80.1833,25.7667,arqueologico,,1875,1250,2500,5,"Brickell Point, Miami Circle (FL), mapa 61. Glades I-II: cuatro postcaninos"
+Adam_Garcia_2003,L074,-81.45,30.8667,arqueologico,,1950,1300,2600,5,"Table Point, Cumberland Island (GA), mapa 63. Deptford: escápula y húmero"
+Adam_Garcia_2003,L075,-64.75,18.35,arqueologico,,755,510,1000,5,"Cinnamon Bay, St. John (VG), mapa 68. incisivo perforado, sitio taíno"
+Adam_Garcia_2003,L076,-80.6,28.0833,arqueologico,,4000,,,5,"South Indian Field, Melbourne (FL), mapa 58. Período Orange, ca. 4000 AP: >=4 focas; sin intervalo de edad"
+Adam_Garcia_2003,L077,-88.75,15.9167,dudoso,1977,,,,5,"Bahia de Amatique (BZ), mapa 15. <1977: avistamiento sin confirmar, posterior a 1952"
+Adam_Garcia_2003,L078,-87.3667,18.5833,dudoso,1957,,,,5,"Banco Chinchorro (QRO), mapa 44. ca. 1957 y <1977: sin confirmar, posteriores a 1952"
+Adam_Garcia_2003,L079,-97.3833,28.6667,dudoso,1749,,,,5,"Nuestra Senora del Espiritu Santo, Goliad (TX), mapa 64. cinco caninos; posible comercio (Raun 1964)"
+Adam_Garcia_2003,L080,-97.4833,27.8333,dudoso,,200,,,5,"Rancho Diermo, Nueces (TX), mapa 65. un canino; posible comercio"
+Timm_et_al_1997,L081,-87.2167,30.4,dudoso,,,,,5,"Pensacola (FL), Timm loc. 15. individuo vagabundo (Allen 1942); coordenadas aproximadas"
+Timm_et_al_1997,L082,-94.8,29.3,dudoso,,,,,5,"Galveston (TX), Timm loc. 16. vagabundo (Davis 1966); Adam y Garcia lo consideran dudoso"
+Timm_et_al_1997,L083,-97.2167,26.0667,dudoso,,,,,5,"Point Isabel (TX), Timm loc. 17. vagabundo (Davis 1966); Adam y Garcia lo consideran dudoso"
+Adam_Garcia_2003,L084,-78.3667,27.2667,toponimo,,,,,5,"Seal Cay, Little Bahama Bank (BS). topónimo que sugiere presencia de focas"
+Adam_Garcia_2003,L085,-78.2,27.0,toponimo,,,,,5,Great Seal Cay (BS). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L086,-78.1667,27.05,toponimo,,,,,5,Little Sale Cay (BS). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L087,-79.3,25.55,toponimo,,,,,5,"Lobos, North Cat Cay (BS). topónimo que sugiere presencia de focas"
+Adam_Garcia_2003,L088,-77.5333,22.4,toponimo,,,,,5,Cay Lobos (BS). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L089,-80.0,23.75,toponimo,,,,,5,"Seal Rock, Cay Sal Bank (BS). topónimo que sugiere presencia de focas"
+Adam_Garcia_2003,L090,-80.05,24.0333,toponimo,,,,,5,"Dog Rocks, Cay Sal Bank (BS). topónimo que sugiere presencia de focas"
+Adam_Garcia_2003,L091,-88.3833,16.1167,toponimo,,,,,5,Seal Cays (BZ). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L092,-86.5833,16.3,toponimo,,,,,5,Seal Shoal (HN). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L093,-83.25,15.9167,toponimo,,,,,5,Seal Cays / Cayos Focas (HN). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L094,-73.0667,18.1833,toponimo,,,,,5,Puit Sale (HT). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L095,-72.55,18.45,toponimo,,,,,5,Robe (HT). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L096,-77.8333,17.0,toponimo,,,,,5,"Seal Rock, Pedro Cays (JM). topónimo que sugiere presencia de focas"
+Adam_Garcia_2003,L097,-77.95,18.05,toponimo,,,,,5,Seals Cove (JM). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L098,-87.4,18.3667,toponimo,,,,,5,Cayo Lobos (QRO). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L099,-83.2833,12.4167,toponimo,,,,,5,Cayo Foca (NI). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L100,-82.9667,12.2833,toponimo,,,,,5,Seal Rock (NI). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L101,-65.3667,18.3333,toponimo,,,,,5,Cayo Lobo (PR). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L102,-65.4167,18.3333,toponimo,,,,,5,Cayo Lobito (PR). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L103,-65.6,18.3833,toponimo,,,,,5,Cayo Lobos (PR). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L104,-71.6333,21.1667,toponimo,,,,,5,Cayes de Seal (TC). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L105,-68.0833,10.4167,toponimo,,,,,5,Cerro El Lobo (VE). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L106,-63.8833,10.7,toponimo,,,,,5,Isla Lobos (VE). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L107,-64.4333,18.5,toponimo,,,,,5,Little Seal Dogs (VG). topónimo que sugiere presencia de focas
+Adam_Garcia_2003,L108,-63.1333,18.2667,toponimo,,,,,5,Seal Islands (VG). topónimo que sugiere presencia de focas
