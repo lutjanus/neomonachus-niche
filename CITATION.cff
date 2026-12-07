@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this repository."
+title: "Caribbean monk seal niche (Neomonachus tropicalis): data and code"
+type: software
+authors:
+  - family-names: "Ramírez Chávez"
+    given-names: "Eduardo Juventino"
+    affiliation: "Departamento de Hidrobiología, Universidad Autónoma Metropolitana, Unidad Iztapalapa"
+  - family-names: "Pérez Padilla"
+    given-names: "Jovana"
+license: MIT
+repository-code: "https://github.com/lutjanus/neomonachus-niche"
+keywords:
+  - species distribution modeling
+  - ecological niche modeling
+  - Maxent
+  - random forest
+  - paleoecology
+  - marine mammals
+  - extinction
+  - Caribbean
+version: "1.0.0"
+date-released: "2026-12-06"
